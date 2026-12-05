@@ -1,0 +1,59 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Ansible
+*.retry
+
+# Python build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local AI models, vector stores, and LangGraph state
+*.gguf
+*.safetensors
+*.sqlite
+*.db
+.langgraph_api/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
